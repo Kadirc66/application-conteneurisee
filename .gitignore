@@ -1,0 +1,14 @@
+.env
+data/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.gradle/
+*.pptx
+*.docx
+*.pdf
+image-simple/
+tp_go/

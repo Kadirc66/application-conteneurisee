@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Conteneurisée</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-docker"></i> Application Conteneurisée</h1>
+            <p>Interface web pour l'API conteneurisée</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Section Status -->
+            <section class="card">
+                <h2><i class="fas fa-heartbeat"></i> Statut de l'API</h2>
+                <div id="status-container">
+                    <div class="loading">
+                        <i class="fas fa-spinner fa-spin"></i> Vérification du statut...
+                    </div>
+                </div>
+                <button id="check-status-btn" class="btn btn-primary">
+                    <i class="fas fa-refresh"></i> Vérifier le statut
+                </button>
+            </section>
+
+            <!-- Section Items -->
+            <section class="card">
+                <h2><i class="fas fa-list"></i> Liste des Items</h2>
+                <div id="items-container">
+                    <div class="loading">
+                        <i class="fas fa-spinner fa-spin"></i> Chargement des items...
+                    </div>
+                </div>
+                <button id="load-items-btn" class="btn btn-primary">
+                    <i class="fas fa-refresh"></i> Actualiser
+                </button>
+            </section>
+
+            <!-- Section Ajout d'Item -->
+            <section class="card">
+                <h2><i class="fas fa-plus"></i> Ajouter un Item</h2>
+                <form id="add-item-form" class="form">
+                    <div class="form-group">
+                        <label for="item-title">Titre *</label>
+                        <input type="text" id="item-title" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="item-description">Description</label>
+                        <textarea id="item-description" name="description" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success">
+                        <i class="fas fa-plus"></i> Ajouter
+                    </button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 Application Conteneurisée - Développée avec Docker</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
